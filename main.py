@@ -6,7 +6,7 @@ from langchain.agents import load_tools, initialize_agent, AgentType
 load_dotenv()
 
 def run_real_agent(task_description: str):
-    print(f"Initializing REAL {name}...")
+    print(f"Initializing REAL social-media-scheduler-agent...")
     llm = ChatOpenAI(temperature=0, model="gpt-4")
     # Load actual working tools
     tools = load_tools(["ddg-search", "wikipedia"], llm=llm)
